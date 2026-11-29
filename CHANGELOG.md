@@ -3,6 +3,14 @@
 All notable changes to the Chicago Delegation web presence are documented here.
 Format follows [keepachangelog.com](https://keepachangelog.com); newest entries at top.
 
+## 2026.11.29
+
+### Fixed
+- Two CSS background images (`white-truffles.png`, `castle-council.png`) referenced with a path relative to the stylesheet that resolved to a nonexistent location, so they never loaded; paths corrected
+
+### Changed
+- Square US-flag logo replaced with updated version (flag tinted to 75%, offset to show more of the star field); header on all pages, `favicon.ico`, `apple-touch-icon.png`, and 192/512 icons regenerated from it
+
 ## 2026.11.24
 
 ### Changed
